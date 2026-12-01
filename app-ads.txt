@@ -1,1 +1,1 @@
-google.com, pub-(pub-2338808133673897), DIRECT, f08c47fec0942fa0
+google.com, pub-2338808133673897, DIRECT, f08c47fec0942fa0
